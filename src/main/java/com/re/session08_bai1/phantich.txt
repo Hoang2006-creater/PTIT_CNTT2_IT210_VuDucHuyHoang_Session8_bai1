@@ -1,0 +1,2 @@
+Dùng @notnull chỉ kiểm tra khác giá trị khác null nhung không kiểm tra chuỗi rỗng và chuỗi toàn khoảng trắng
+Trong controller không dùng @Valid nên hacker gửi json thiếu field và dữ liệu đi thẳng vào logic.
